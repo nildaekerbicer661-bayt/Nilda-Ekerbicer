@@ -1,0 +1,1975 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="RRcikb8sIpdA4Gkfv9kBx0qdWtV1-F8utYM2Bl5nThg" />
+  <title>Nilda Ekerbiçer — Takı Kataloğu</title>
+  <meta name="description" content="Nilda Ekerbiçer takı ve doğal taş koleksiyonu. Bursa Naz Butik'te başlayan zamansız parçalar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #F2ECE2;
+      --surface-soft: #F6F2EB;
+      --card: #FFFDF9;
+      --border: #E2D9CB;
+      --ink: #241F1B;
+      --muted: #6E6357;
+      --accent: #94764E;
+      --accent-dark: #745B3A;
+      --serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --radius: 10px;
+      --max: 1240px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .topbar {
+      background: var(--ink);
+      color: #F4EFE7;
+      font-size: 11.5px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-align: center;
+      padding: 9px 16px;
+      font-weight: 400;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-name {
+      font-family: var(--serif);
+      font-size: 27px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+    }
+
+    .brand-sub {
+      font-size: 9.5px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    nav.desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-size: 12.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    nav.desktop-nav a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.2s ease;
+    }
+
+    nav.desktop-nav a:hover {
+      color: var(--ink);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .fav-header-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      color: var(--ink);
+      border: 1px solid var(--border);
+      background: var(--card);
+      padding: 8px 13px;
+      border-radius: 999px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .fav-header-btn:hover {
+      border-color: var(--accent);
+      background: var(--surface-soft);
+    }
+
+    .fav-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      font-size: 10.5px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #FAF7F2;
+    }
+
+    .menu-toggle {
+      display: none;
+      padding: 8px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--card);
+    }
+
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      padding: 14px 24px 20px;
+      gap: 12px;
+    }
+
+    .mobile-nav.open {
+      display: flex;
+    }
+
+    .mobile-nav a {
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+      padding: 4px 0;
+    }
+
+    .hero {
+      padding: 64px 0 72px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(46px, 5.8vw, 72px);
+      font-weight: 400;
+      line-height: 1.04;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 22px;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent-dark);
+    }
+
+    .hero p.lead {
+      font-size: 15.5px;
+      color: var(--muted);
+      max-width: 470px;
+      line-height: 1.78;
+      margin-bottom: 34px;
+      font-weight: 300;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--ink);
+      color: #FAF7F2;
+      padding: 13px 28px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--ink);
+      padding: 12px 26px;
+      border-radius: 999px;
+      font-size: 12px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ink);
+      background: var(--surface-soft);
+    }
+
+    .hero-meta {
+      margin-top: 40px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 36px;
+      flex-wrap: wrap;
+    }
+
+    .hero-meta-item span {
+      display: block;
+    }
+
+    .hero-meta-num {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+
+    .hero-meta-label {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .hero-visual {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 14px;
+      align-items: end;
+    }
+
+    .hero-frame {
+      overflow: hidden;
+      border-radius: var(--radius);
+      background: var(--surface);
+      border: 1px solid rgba(226, 217, 203, 0.7);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(1.01) contrast(1.025) saturate(1.02);
+      transition: transform 0.7s ease;
+    }
+
+    .hero-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    .hero-frame-main {
+      aspect-ratio: 4 / 5;
+    }
+
+    .hero-side-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-frame-small {
+      aspect-ratio: 1 / 1;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 34px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(32px, 3.8vw, 44px);
+      font-weight: 400;
+      line-height: 1.12;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 420px;
+      font-weight: 300;
+    }
+
+    .categories-section {
+      padding: 20px 0 76px;
+    }
+
+    .category-showcase {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .cat-card {
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .cat-card-img {
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid rgba(226, 217, 203, 0.8);
+    }
+
+    .cat-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(1.01) contrast(1.02) saturate(1.02);
+      transition: transform 0.55s ease;
+    }
+
+    .cat-card:hover .cat-card-img img {
+      transform: scale(1.05);
+    }
+
+    .cat-card-title {
+      font-family: var(--serif);
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+
+    .cat-card-count {
+      font-size: 11px;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    .catalog-section {
+      padding: 72px 0 88px;
+      border-top: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .controls-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+
+    .controls-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 260px;
+      max-width: 340px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 11px 16px 11px 40px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 13px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .search-box input:focus {
+      border-color: var(--accent);
+    }
+
+    .search-box svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    .result-info {
+      font-size: 12.5px;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .pill:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+
+    .pill.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #FAF7F2;
+    }
+
+    .cat-groups-container {
+      display: flex;
+      flex-direction: column;
+      gap: 56px;
+    }
+
+    .cat-group-block {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .cat-group-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cat-group-title {
+      font-family: var(--serif);
+      font-size: clamp(26px, 2.8vw, 32px);
+      font-weight: 400;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+
+    .cat-group-count {
+      font-size: 11.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 26px 20px;
+    }
+
+    .product-card {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .product-thumb {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      overflow: hidden;
+      border-radius: 8px;
+      background: var(--surface);
+      cursor: pointer;
+    }
+
+    .product-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(1.01) contrast(1.03) saturate(1.02);
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .product-card:hover .product-thumb img {
+      transform: scale(1.04);
+    }
+
+    .card-fav-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 253, 249, 0.88);
+      border: 1px solid rgba(226, 217, 203, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .card-fav-btn:hover {
+      transform: scale(1.06);
+      background: #FFFDF9;
+    }
+
+    .card-fav-btn.active svg {
+      fill: #94764E;
+      stroke: #94764E;
+    }
+
+    .card-code {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      padding: 4px 8px;
+      border-radius: 4px;
+      background: rgba(255, 253, 249, 0.88);
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .product-info {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .product-name {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+
+    .product-price {
+      font-size: 13px;
+      color: var(--accent-dark);
+      font-weight: 500;
+      white-space: nowrap;
+    }
+
+    .product-cat {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: -6px;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 72px 20px;
+      color: var(--muted);
+    }
+
+    .empty-state p {
+      font-family: var(--serif);
+      font-size: 24px;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .story-section {
+      padding: 108px 0;
+      border-top: 1px solid var(--border);
+      background: linear-gradient(180deg, var(--bg) 0%, #F7F2EA 100%);
+    }
+
+    .story-card {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 68px 64px 56px;
+      overflow: hidden;
+    }
+
+    .story-main-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 64px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .story-visual-stack {
+      position: relative;
+      padding-bottom: 52px;
+    }
+
+    .story-photo {
+      aspect-ratio: 4 / 5;
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      width: 88%;
+    }
+
+    .story-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(1.01) contrast(1.025) saturate(1.02);
+    }
+
+    .story-note-card {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 78%;
+      background: #FCF9F3;
+      border: 1px solid #DDD2C1;
+      border-radius: 6px;
+      padding: 22px 24px 20px;
+      box-shadow: 0 22px 44px rgba(36, 31, 27, 0.08);
+      transform: rotate(-1.2deg);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .story-note-card::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid rgba(148, 118, 78, 0.22);
+      border-radius: 3px;
+      pointer-events: none;
+    }
+
+    .story-note-card:hover {
+      transform: rotate(0deg) translateY(-3px);
+      box-shadow: 0 26px 50px rgba(36, 31, 27, 0.11);
+    }
+
+    .story-note-label {
+      font-size: 9px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 9px;
+      font-weight: 500;
+    }
+
+    .story-note-text {
+      font-family: var(--serif);
+      font-size: 16.5px;
+      line-height: 1.5;
+      color: var(--ink);
+      font-style: italic;
+    }
+
+    .story-note-sign {
+      margin-top: 12px;
+      font-size: 10.5px;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .story-botanical {
+      position: absolute;
+      right: -28px;
+      top: -28px;
+      width: 240px;
+      opacity: 0.11;
+      pointer-events: none;
+    }
+
+    .story-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .story-headline {
+      font-family: var(--serif);
+      font-size: clamp(36px, 4.1vw, 52px);
+      line-height: 1.08;
+      color: var(--ink);
+      font-weight: 400;
+      margin: 14px 0 26px;
+      letter-spacing: -0.01em;
+    }
+
+    .story-headline em {
+      font-style: italic;
+      color: var(--accent-dark);
+    }
+
+    .story-body {
+      font-size: 15px;
+      color: #544B42;
+      line-height: 1.88;
+      margin-bottom: 18px;
+      font-weight: 300;
+    }
+
+    .story-body strong {
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .story-ethos {
+      margin: 28px 0 30px;
+      padding: 6px 0 6px 20px;
+      border-left: 2px solid var(--accent);
+      font-family: var(--serif);
+      font-size: clamp(19px, 2vw, 22px);
+      line-height: 1.5;
+      color: var(--ink);
+      font-style: italic;
+    }
+
+    .story-signature-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .story-signature {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 32px;
+      color: var(--accent-dark);
+      line-height: 1;
+    }
+
+    .story-location {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .story-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 32px;
+      margin-top: 52px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      position: relative;
+      z-index: 1;
+    }
+
+    .story-pillar-kicker {
+      font-family: var(--serif);
+      font-size: 13px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .story-pillar-title {
+      font-family: var(--serif);
+      font-size: 21px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .story-pillar-desc {
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--muted);
+      font-weight: 300;
+    }
+
+    @media (max-width: 900px) {
+      .story-card {
+        padding: 40px 28px 36px;
+      }
+      .story-main-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .story-pillars {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-top: 38px;
+        padding-top: 26px;
+      }
+      .story-photo {
+        width: 100%;
+      }
+      .story-note-card {
+        position: relative;
+        width: 100%;
+        margin-top: -32px;
+        transform: none;
+      }
+      .story-visual-stack {
+        padding-bottom: 0;
+      }
+    }
+
+    .info-section {
+      padding: 84px 0;
+      border-top: 1px solid var(--border);
+      background: var(--surface-soft);
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .info-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .info-num {
+      font-family: var(--serif);
+      font-size: 16px;
+      color: var(--accent);
+      letter-spacing: 0.12em;
+    }
+
+    .info-box h3 {
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .info-box p {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.72;
+      font-weight: 300;
+      flex: 1;
+    }
+
+    .info-link {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+      border-bottom: 1px solid var(--accent);
+      align-self: flex-start;
+      padding-bottom: 3px;
+      margin-top: 6px;
+      transition: color 0.2s ease;
+    }
+
+    .info-link:hover {
+      color: var(--accent-dark);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      padding: 48px 0 36px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      font-family: var(--serif);
+      font-size: 24px;
+      font-weight: 500;
+    }
+
+    .footer-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink);
+    }
+
+    .footer-bottom {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 11.5px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(24, 20, 17, 0.72);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      position: relative;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      width: 100%;
+      max-width: 920px;
+      max-height: 92vh;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      z-index: 10;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 253, 249, 0.92);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .modal-close:hover {
+      background: #FFFDF9;
+    }
+
+    .modal-media {
+      position: relative;
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      min-height: 360px;
+    }
+
+    .modal-media img {
+      width: 100%;
+      height: 100%;
+      max-height: 88vh;
+      object-fit: cover;
+      filter: brightness(1.01) contrast(1.03) saturate(1.02);
+    }
+
+    .modal-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 253, 249, 0.88);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink);
+      font-size: 20px;
+    }
+
+    .modal-nav-btn:hover {
+      background: #FFFDF9;
+    }
+
+    .modal-prev { left: 12px; }
+    .modal-next { right: 12px; }
+
+    .modal-body {
+      padding: 40px 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow-y: auto;
+    }
+
+    .modal-cat {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .modal-title {
+      font-family: var(--serif);
+      font-size: 34px;
+      font-weight: 400;
+      line-height: 1.12;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .modal-code {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      margin-bottom: 20px;
+    }
+
+    .modal-price {
+      font-family: var(--serif);
+      font-size: 24px;
+      color: var(--accent-dark);
+      margin-bottom: 18px;
+    }
+
+    .modal-note {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.75;
+      margin-bottom: 26px;
+      font-weight: 300;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .modal-actions .btn-primary,
+    .modal-actions .btn-secondary {
+      width: 100%;
+    }
+
+    .modal-hint {
+      margin-top: 14px;
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ink);
+      color: #FAF7F2;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 200;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 1080px) {
+      .category-showcase {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .story-card {
+        padding: 44px 36px;
+        gap: 36px;
+      }
+    }
+
+    @media (max-width: 820px) {
+      nav.desktop-nav {
+        display: none;
+      }
+      .menu-toggle {
+        display: inline-flex;
+      }
+      .hero {
+        padding: 36px 0 52px;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      .story-card {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+      }
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+      .modal-dialog {
+        grid-template-columns: 1fr;
+        max-height: 94vh;
+        overflow-y: auto;
+      }
+      .modal-media {
+        min-height: 280px;
+      }
+      .modal-media img {
+        max-height: 50vh;
+      }
+      .modal-body {
+        padding: 26px 22px 30px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 0 16px;
+      }
+      .brand-name {
+        font-size: 22px;
+      }
+      .category-showcase {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+      }
+      .product-name {
+        font-size: 16.5px;
+      }
+      .hero-meta {
+        gap: 22px;
+      }
+      .fav-label-text {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">Bursa · Naz Butik &nbsp;|&nbsp; Dijital Ürün Kataloğu</div>
+
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Nilda Ekerbiçer</span>
+        <span class="brand-sub">Takı &amp; Doğal Taş</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Ana menü">
+        <a href="#kategoriler">Kategoriler</a>
+        <a href="#katalog">Katalog</a>
+        <a href="#hikayemiz">Hikayemiz</a>
+        <a href="#iletisim">Sipariş &amp; İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="fav-header-btn" id="headerFavBtn" type="button" title="Beğendiklerim">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          <span class="fav-label-text">Beğendiklerim</span>
+          <span class="fav-count" id="favCount">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobil menü">
+      <a href="#kategoriler">Kategoriler</a>
+      <a href="#katalog">Katalog</a>
+      <a href="#hikayemiz">Hikayemiz</a>
+      <a href="#iletisim">Sipariş &amp; İletişim</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Bursa · Naz Butik</p>
+          <h1>Zamansız parçalar,<br /><em>özel</em> dokunuşlar.</h1>
+          <p class="lead">
+            Sıradan olanın ötesine geçip ruha ve göze hitap eden seçki. Tüm koleksiyonumuzu inceleyebilir, beğendiğiniz parçaların kodunu alarak Instagram veya Shopier üzerinden bize ulaşabilirsiniz.
+          </p>
+          <div class="hero-buttons">
+            <a href="#katalog" class="btn-primary">Kataloğu İncele</a>
+            <a href="#hikayemiz" class="btn-secondary">Hikayemiz</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-num" id="totalProductStat">138</span>
+              <span class="hero-meta-label">Seçili Parça</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-num">7</span>
+              <span class="hero-meta-label">Kategori</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-num">@nilda.atelierr</span>
+              <span class="hero-meta-label">Instagram</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame hero-frame-main">
+            <img src="images/kupeler/kupeler-01.jpg" alt="Nilda Ekerbiçer küpe koleksiyonu" />
+          </div>
+          <div class="hero-side-stack">
+            <div class="hero-frame hero-frame-small">
+              <img src="images/dogal-tas-bileklik/dogal-tas-bileklik-01.jpg" alt="Doğal taş bileklik" />
+            </div>
+            <div class="hero-frame hero-frame-small">
+              <img src="images/yuzukler/yuzukler-01.jpg" alt="Yüzük koleksiyonu" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section" id="kategoriler">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Kategoriler</h2>
+          <p class="section-desc">İlgilendiğiniz koleksiyona tıklayarak doğrudan o gruptaki tüm parçaları görebilirsiniz.</p>
+        </div>
+        <div class="category-showcase" id="categoryShowcase"></div>
+      </div>
+    </section>
+
+    <section class="catalog-section" id="katalog">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Tüm Koleksiyon</h2>
+          <p class="section-desc">Fotoğraflara tıklayarak ürünü büyük boyutta inceleyebilir, kodunu kopyalayıp bize yazabilirsiniz.</p>
+        </div>
+
+        <div class="controls-bar">
+          <div class="controls-top">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <input type="search" id="searchInput" placeholder="Ürün kodu veya kategori ara (ör. KL-01)" aria-label="Ürün ara" />
+            </div>
+            <div class="result-info" id="resultInfo">138 ürün gösteriliyor</div>
+          </div>
+
+          <div class="filter-pills" id="filterPills" role="tablist" aria-label="Kategori filtreleri"></div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="story-section" id="hikayemiz">
+      <div class="container">
+        <div class="story-card">
+          <div class="story-main-grid">
+            <div class="story-visual-stack">
+              <div class="story-photo">
+                <img src="images/naz-butik-stand.jpg" alt="Naz Butik içerisindeki Nilda Ekerbiçer takı standı" />
+              </div>
+              <div class="story-note-card">
+                <div class="story-note-label">Her Siparişte Pakette</div>
+                <p class="story-note-text">
+                  “Naz Butik’te tek bir stantla başlayan büyük bir hayalin izidir. Bu hikayeye ortak olduğunuz için teşekkür ederiz.”
+                </p>
+              </div>
+            </div>
+
+            <div class="story-content">
+              <p class="eyebrow">Hikayemiz · Naz Butik</p>
+              <h2 class="story-headline">
+                Küçük bir stanttan,<br />kalıcı bir <em>zarafete.</em>
+              </h2>
+              <p class="story-body">
+                <strong>Naz Butik</strong>’in bir köşesinde kurduğum tek bir takı standıyla başladı her şey. İlk günden beri amacım netti: abartıdan uzak, özenle seçilmiş ve taktığınızda kendinizi iyi hissettirecek zamansız parçaları bir araya getirmek.
+              </p>
+              <p class="story-body">
+                Bugün aynı özeni her siparişte sürdürüyor, her paketin içine hikayemizi taşıyan <strong>teşekkür kartımızı</strong> ekliyoruz.
+              </p>
+
+              <div class="story-ethos">
+                “Tarzınıza yalnızca şıklık değil; her baktığınızda kendinizi güçlü, zarif ve özel hissettirecek bir iz bırakmak.”
+              </div>
+
+              <div class="story-signature-row">
+                <div class="story-signature">Nilda Ekerbiçer</div>
+                <div class="story-location">Bursa · @nilda.atelierr</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-pillars">
+            <div>
+              <div class="story-pillar-kicker">01 · Başlangıç</div>
+              <div class="story-pillar-title">Naz Butik’teki İlk Stant</div>
+              <div class="story-pillar-desc">Naz Butik’te tek bir stantla filizlenen, her detayı özenle kurulan gerçek bir marka yolculuğu.</div>
+            </div>
+            <div>
+              <div class="story-pillar-kicker">02 · Seçkinin Dili</div>
+              <div class="story-pillar-title">Zamansız &amp; Doğal</div>
+              <div class="story-pillar-desc">Sade formlar, doğal taş dokuları ve aynı modelde yan yana kıyaslayabileceğiniz renk seçenekleri.</div>
+            </div>
+            <div>
+              <div class="story-pillar-kicker">03 · İmzamız</div>
+              <div class="story-pillar-title">Paketteki Teşekkür Kartı</div>
+              <div class="story-pillar-desc">Her sipariş yalnızca bir aksesuar değil, hikayemizi taşıyan kişisel bir hatıra olarak ulaşır.</div>
+            </div>
+          </div>
+
+          <svg class="story-botanical" viewBox="0 0 240 240" fill="none" stroke="#94764E" stroke-width="1.2">
+            <path d="M190 230 C165 180 135 140 90 95 C65 70 48 48 35 20" stroke-linecap="round"/>
+            <path d="M148 168 C162 145 178 128 202 118" stroke-linecap="round"/>
+            <path d="M118 128 C105 100 104 75 112 52" stroke-linecap="round"/>
+            <circle cx="35" cy="20" r="6" fill="#E8DCCB"/>
+            <circle cx="52" cy="40" r="5" fill="#E8DCCB"/>
+            <circle cx="202" cy="118" r="6" fill="#E8DCCB"/>
+            <circle cx="178" cy="133" r="4.5" fill="#E8DCCB"/>
+            <circle cx="112" cy="52" r="6" fill="#E8DCCB"/>
+            <circle cx="106" cy="76" r="4.5" fill="#E8DCCB"/>
+            <circle cx="88" cy="95" r="5" fill="#E8DCCB"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="iletisim">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Nasıl Ulaşabilirsiniz?</h2>
+          <p class="section-desc">Bu site yalnızca kataloğumuzdur; sipariş ve bilgi için aşağıdaki kanallarımızdan dilediğinizi kullanabilirsiniz.</p>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-box">
+            <span class="info-num">01</span>
+            <h3>Instagram’dan Yazın</h3>
+            <p>
+              Beğendiğiniz ürünün kodunu (örneğin <strong>KP-04</strong>) kopyalayıp DM üzerinden bize ileterek stok, ölçü ve fiyat bilgisi alabilirsiniz.
+            </p>
+            <a class="info-link" id="igInfoLink" href="#iletisim">@nilda.atelierr →</a>
+          </div>
+
+          <div class="info-box">
+            <span class="info-num">02</span>
+            <h3>Shopier Mağazamız</h3>
+            <p>
+              Online ve güvenli ödeme ile sipariş vermek için Shopier mağazamızı ziyaret edebilirsiniz. Link eklendiğinde buradan doğrudan açılacaktır.
+            </p>
+            <a class="info-link" id="shopierInfoLink" href="#iletisim">Yakında aktif →</a>
+          </div>
+
+          <div class="info-box">
+            <span class="info-num">03</span>
+            <h3>Bursa · Naz Butik</h3>
+            <p>
+              Ürünlerimizi yakından görmek, denemek ve doğal taşları elinizde incelemek isterseniz Naz Butik içerisindeki standımıza bekleriz.
+            </p>
+            <a class="info-link" href="#hikayemiz">Hikayemizi oku →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">Nilda Ekerbiçer</div>
+          <div class="footer-note">Takı &amp; Doğal Taş Seçkisi · Bursa Naz Butik</div>
+        </div>
+        <div class="footer-links">
+          <a href="#kategoriler">Kategoriler</a>
+          <a href="#katalog">Katalog</a>
+          <a href="#hikayemiz">Hikayemiz</a>
+          <a id="footerIgLink" href="#iletisim">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 Nilda Ekerbiçer</span>
+        <span>Tüm ürün fotoğrafları kataloğa özeldir.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Kapat">×</button>
+
+      <div class="modal-media">
+        <button class="modal-nav-btn modal-prev" id="modalPrev" type="button" aria-label="Önceki ürün">‹</button>
+        <img id="modalImg" src="" alt="" />
+        <button class="modal-nav-btn modal-next" id="modalNext" type="button" aria-label="Sonraki ürün">›</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-cat" id="modalCat">Kategori</div>
+        <h3 class="modal-title" id="modalTitle">Ürün Adı</h3>
+        <div class="modal-code" id="modalCode">Ürün Kodu: KL-01</div>
+        <div class="modal-price" id="modalPrice"></div>
+        <p class="modal-note" id="modalNote"></p>
+
+        <div class="modal-actions">
+          <button class="btn-primary" id="modalCopyBtn" type="button">Kodu Kopyala &amp; Instagram’da Sor</button>
+          <a class="btn-secondary" id="modalShopierBtn" href="#iletisim">Shopier’de İncele</a>
+          <button class="btn-secondary" id="modalFavBtn" type="button">Beğendiklerime Ekle</button>
+        </div>
+
+        <p class="modal-hint">
+          Ürün kodunu kopyaladığınızda Instagram (@nilda.atelierr) üzerinden kolayca mesaj gönderebilirsiniz.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script>
+    // Shopier hesabını açtığında shopierUrl alanına linkini yazman yeterli.
+    const SITE_CONFIG = {
+      brand: "Nilda Ekerbiçer",
+      instagramHandle: "nilda.atelierr",
+      instagramUrl: "https://www.instagram.com/" + "nilda.atelierr/",
+      shopierUrl: "",
+    };
+
+    const CATEGORIES = [
+      { slug: "kolyeler", label: "Kolyeler" },
+      { slug: "bileklikler", label: "Bileklikler" },
+      { slug: "kupeler", label: "Küpeler" },
+      { slug: "yuzukler", label: "Yüzükler" },
+      { slug: "dogal-tas-bileklik", label: "Doğal Taş Bileklik" },
+      { slug: "dogal-tas-yuzuk", label: "Doğal Taş Yüzük" },
+      { slug: "anahtarliklar", label: "El Yapımı Anahtarlıklar" },
+    ];
+
+    const PRODUCTS = Array.isArray(window.CATALOG_PRODUCTS) ? window.CATALOG_PRODUCTS : [];
+    const FAV_KEY = "nilda_ekerbicer_favs_v1";
+
+    let state = {
+      category: "all",
+      query: "",
+      favorites: loadFavorites(),
+      filtered: [...PRODUCTS],
+      modalIndex: -1,
+    };
+
+    function loadFavorites() {
+      try {
+        const raw = localStorage.getItem(FAV_KEY);
+        const arr = raw ? JSON.parse(raw) : [];
+        return Array.isArray(arr) ? arr : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveFavorites() {
+      try {
+        localStorage.setItem(FAV_KEY, JSON.stringify(state.favorites));
+      } catch (e) {}
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+      }
+      fallbackCopy(text);
+      return Promise.resolve();
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+
+    function renderShowcase() {
+      const wrap = document.getElementById("categoryShowcase");
+      wrap.innerHTML = CATEGORIES.map((cat) => {
+        const items = PRODUCTS.filter((p) => p.category === cat.slug);
+        const cover = items[0] ? items[0].image : "";
+        return `
+          <button class="cat-card" type="button" data-cat="${cat.slug}">
+            <div class="cat-card-img">
+              <img src="${cover}" alt="${cat.label}" loading="lazy" />
+            </div>
+            <span class="cat-card-title">${cat.label}</span>
+            <span class="cat-card-count">${items.length} parça</span>
+          </button>
+        `;
+      }).join("");
+
+      wrap.querySelectorAll(".cat-card").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.category = btn.dataset.cat;
+          updateFilterAndRender();
+          document.getElementById("katalog").scrollIntoView({ behavior: "smooth" });
+        });
+      });
+    }
+
+    function renderFilterPills() {
+      const wrap = document.getElementById("filterPills");
+      const pills = [
+        { slug: "all", label: `Tümü (${PRODUCTS.length})` },
+        ...CATEGORIES.map((c) => {
+          const count = PRODUCTS.filter((p) => p.category === c.slug).length;
+          return { slug: c.slug, label: `${c.label} (${count})` };
+        }),
+        { slug: "favorites", label: `Beğendiklerim (${state.favorites.length})` },
+      ];
+
+      wrap.innerHTML = pills.map((p) => `
+        <button class="pill ${state.category === p.slug ? "active" : ""}" type="button" data-filter="${p.slug}">
+          ${p.label}
+        </button>
+      `).join("");
+
+      wrap.querySelectorAll(".pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.category = btn.dataset.filter;
+          updateFilterAndRender();
+        });
+      });
+    }
+
+    function getFilteredProducts() {
+      const q = state.query.trim().toLocaleLowerCase("tr-TR");
+      return PRODUCTS.filter((p) => {
+        if (state.category === "favorites") {
+          if (!state.favorites.includes(p.id)) return false;
+        } else if (state.category !== "all" && p.category !== state.category) {
+          return false;
+        }
+        if (q) {
+          const hay = `${p.id} ${p.name} ${p.categoryLabel} ${p.note || ""}`.toLocaleLowerCase("tr-TR");
+          return hay.includes(q);
+        }
+        return true;
+      });
+    }
+
+    function buildCardHtml(p, idx) {
+      const isFav = state.favorites.includes(p.id);
+      return `
+        <article class="product-card">
+          <div class="product-thumb" data-open-idx="${idx}">
+            <img src="${p.image}" alt="${p.name} (${p.id})" loading="lazy" />
+            <span class="card-code">${p.id}</span>
+            <button class="card-fav-btn ${isFav ? "active" : ""}" type="button" data-fav-id="${p.id}" aria-label="${isFav ? "Beğenilerden çıkar" : "Beğenilere ekle"}">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+            </button>
+          </div>
+          <div class="product-info" data-open-idx="${idx}">
+            <div class="product-name">${p.name}</div>
+            ${p.price ? `<div class="product-price">${p.price}</div>` : ""}
+          </div>
+          <div class="product-cat">${p.categoryLabel}</div>
+          ${p.note ? `<div style="font-size:12px;color:#6E6357;line-height:1.45;margin-top:-2px;font-weight:300;">${p.note}</div>` : ""}
+        </article>
+      `;
+    }
+
+    function renderGrid() {
+      const grid = document.getElementById("productGrid");
+      const info = document.getElementById("resultInfo");
+      state.filtered = getFilteredProducts();
+
+      info.textContent = `${state.filtered.length} ürün gösteriliyor`;
+      document.getElementById("favCount").textContent = state.favorites.length;
+
+      if (state.filtered.length === 0) {
+        grid.className = "product-grid";
+        const msg = state.category === "favorites"
+          ? "Henüz beğendiğiniz bir ürün yok."
+          : "Aramanızla eşleşen ürün bulunamadı.";
+        const sub = state.category === "favorites"
+          ? "Ürünlerin sağ üst köşesindeki kalp simgesine dokunarak kendi listenizi oluşturabilirsiniz."
+          : "Farklı bir kod veya kategori seçerek tekrar deneyebilirsiniz.";
+        grid.innerHTML = `
+          <div class="empty-state">
+            <p>${msg}</p>
+            <span>${sub}</span>
+          </div>
+        `;
+        return;
+      }
+
+      const showGrouped = state.category === "all" && state.query.trim() === "";
+      if (showGrouped) {
+        grid.className = "cat-groups-container";
+        let runningIdx = 0;
+        const blocks = [];
+        for (const cat of CATEGORIES) {
+          const items = state.filtered.filter((p) => p.category === cat.slug);
+          if (items.length === 0) continue;
+          const cards = items.map((p) => {
+            const card = buildCardHtml(p, runningIdx);
+            runningIdx += 1;
+            return card;
+          }).join("");
+          blocks.push(`
+            <div class="cat-group-block" id="group-${cat.slug}">
+              <div class="cat-group-header">
+                <h3 class="cat-group-title">${cat.label}</h3>
+                <span class="cat-group-count">${items.length} parça</span>
+              </div>
+              <div class="product-grid">${cards}</div>
+            </div>
+          `);
+        }
+        grid.innerHTML = blocks.join("");
+      } else {
+        grid.className = "product-grid";
+        grid.innerHTML = state.filtered.map((p, idx) => buildCardHtml(p, idx)).join("");
+      }
+
+      grid.querySelectorAll("[data-open-idx]").forEach((el) => {
+        el.addEventListener("click", (e) => {
+          if (e.target.closest("[data-fav-id]")) return;
+          openModal(Number(el.dataset.openIdx));
+        });
+      });
+
+      grid.querySelectorAll("[data-fav-id]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          toggleFavorite(btn.dataset.favId);
+        });
+      });
+    }
+
+    function toggleFavorite(id) {
+      const i = state.favorites.indexOf(id);
+      if (i >= 0) {
+        state.favorites.splice(i, 1);
+        showToast(`${id} beğenilerden çıkarıldı`);
+      } else {
+        state.favorites.push(id);
+        showToast(`${id} beğenilerinize eklendi`);
+      }
+      saveFavorites();
+      renderFilterPills();
+      renderGrid();
+      if (state.modalIndex >= 0 && state.filtered[state.modalIndex]) {
+        syncModalFavBtn(state.filtered[state.modalIndex].id);
+      }
+    }
+
+    function syncModalFavBtn(id) {
+      const btn = document.getElementById("modalFavBtn");
+      const active = state.favorites.includes(id);
+      btn.textContent = active ? "Beğendiklerimde Kayıtlı ✓" : "Beğendiklerime Ekle";
+    }
+
+    function openModal(idx) {
+      if (idx < 0 || idx >= state.filtered.length) return;
+      state.modalIndex = idx;
+      const p = state.filtered[idx];
+      document.getElementById("modalImg").src = p.image;
+      document.getElementById("modalImg").alt = p.name;
+      document.getElementById("modalCat").textContent = p.categoryLabel;
+      document.getElementById("modalTitle").textContent = p.name;
+      document.getElementById("modalCode").textContent = `Ürün Kodu: ${p.id}`;
+
+      const priceEl = document.getElementById("modalPrice");
+      priceEl.textContent = p.price ? p.price : "";
+      priceEl.style.display = p.price ? "block" : "none";
+
+      const noteEl = document.getElementById("modalNote");
+      noteEl.textContent = p.note || "Bu parça hakkında fiyat, ölçü ve güncel stok bilgisi için ürün kodunu belirterek Instagram hesabımızdan bize ulaşabilirsiniz.";
+
+      const shopierLink = p.shopierUrl || SITE_CONFIG.shopierUrl;
+      const shopierBtn = document.getElementById("modalShopierBtn");
+      if (shopierLink) {
+        shopierBtn.href = shopierLink;
+        shopierBtn.target = "_blank";
+        shopierBtn.rel = "noopener noreferrer";
+        shopierBtn.textContent = "Shopier’de Satın Al";
+        shopierBtn.style.opacity = "1";
+      } else {
+        shopierBtn.removeAttribute("target");
+        shopierBtn.href = "#iletisim";
+        shopierBtn.textContent = "Shopier Mağazamız Yakında";
+        shopierBtn.style.opacity = "0.78";
+      }
+
+      syncModalFavBtn(p.id);
+      document.getElementById("productModal").classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      document.getElementById("productModal").classList.remove("open");
+      document.body.style.overflow = "";
+      state.modalIndex = -1;
+    }
+
+    function stepModal(delta) {
+      if (state.modalIndex < 0 || state.filtered.length === 0) return;
+      const next = (state.modalIndex + delta + state.filtered.length) % state.filtered.length;
+      openModal(next);
+    }
+
+    function updateFilterAndRender() {
+      renderFilterPills();
+      renderGrid();
+    }
+
+    function initLinks() {
+      document.getElementById("totalProductStat").textContent = PRODUCTS.length;
+      const igLink = document.getElementById("igInfoLink");
+      igLink.href = SITE_CONFIG.instagramUrl;
+      igLink.target = "_blank";
+      igLink.rel = "noopener noreferrer";
+      igLink.textContent = `@${SITE_CONFIG.instagramHandle} →`;
+
+      const fIg = document.getElementById("footerIgLink");
+      fIg.href = SITE_CONFIG.instagramUrl;
+      fIg.target = "_blank";
+      fIg.rel = "noopener noreferrer";
+
+      const shopierInfo = document.getElementById("shopierInfoLink");
+      if (SITE_CONFIG.shopierUrl) {
+        shopierInfo.href = SITE_CONFIG.shopierUrl;
+        shopierInfo.target = "_blank";
+        shopierInfo.rel = "noopener noreferrer";
+        shopierInfo.textContent = "Shopier’e Git →";
+      }
+    }
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.query = e.target.value;
+      renderGrid();
+    });
+
+    document.getElementById("headerFavBtn").addEventListener("click", () => {
+      state.category = "favorites";
+      updateFilterAndRender();
+      document.getElementById("katalog").scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.getElementById("menuToggle").addEventListener("click", () => {
+      document.getElementById("mobileNav").classList.toggle("open");
+    });
+
+    document.querySelectorAll("#mobileNav a").forEach((a) => {
+      a.addEventListener("click", () => {
+        document.getElementById("mobileNav").classList.remove("open");
+      });
+    });
+
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("modalPrev").addEventListener("click", () => stepModal(-1));
+    document.getElementById("modalNext").addEventListener("click", () => stepModal(1));
+
+    document.getElementById("productModal").addEventListener("click", (e) => {
+      if (e.target.id === "productModal") closeModal();
+    });
+
+    document.getElementById("modalCopyBtn").addEventListener("click", () => {
+      const p = state.filtered[state.modalIndex];
+      if (!p) return;
+      const text = `Merhaba, katalogdaki ${p.name} (${p.id}) hakkında bilgi alabilir miyim?`;
+      copyText(text).then(() => {
+        showToast(`${p.id} kodu kopyalandı, Instagram açılıyor`);
+        window.open(SITE_CONFIG.instagramUrl, "_blank", "noopener,noreferrer");
+      });
+    });
+
+    document.getElementById("modalShopierBtn").addEventListener("click", (e) => {
+      const p = state.filtered[state.modalIndex];
+      const link = p ? (p.shopierUrl || SITE_CONFIG.shopierUrl) : SITE_CONFIG.shopierUrl;
+      if (!link) {
+        e.preventDefault();
+        showToast("Shopier linki henüz eklenmedi — Instagram’dan yazabilirsiniz");
+      }
+    });
+
+    document.getElementById("modalFavBtn").addEventListener("click", () => {
+      const p = state.filtered[state.modalIndex];
+      if (p) toggleFavorite(p.id);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (state.modalIndex < 0) return;
+      if (e.key === "Escape") closeModal();
+      if (e.key === "ArrowLeft") stepModal(-1);
+      if (e.key === "ArrowRight") stepModal(1);
+    });
+
+    initLinks();
+    renderShowcase();
+    updateFilterAndRender();
+  </script>
+</body>
+</html>
